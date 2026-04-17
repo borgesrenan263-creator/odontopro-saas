@@ -1,0 +1,23 @@
+# Dependências
+node_modules/
+
+# Arquivos de ambiente (contém senhas!)
+.env
+
+# Banco de dados local (não versionar)
+database/*.db
+
+# Uploads de imagens (podem ser grandes)
+uploads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

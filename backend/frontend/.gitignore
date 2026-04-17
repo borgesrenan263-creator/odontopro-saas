@@ -1,0 +1,15 @@
+# Dependências
+node_modules/
+dist/
+dist-ssr/
+
+# Build
+*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+
+# Editor
+.vscode/
+.idea/
